@@ -12,8 +12,7 @@ The repository is intended to facilitate the reproduction of the numerical exper
 • processed/: Contains processed graph datasets and trained model checkpoints for the masking strategies investigated in this study.​
 The main contents are organized as follows:​
 • processed/MS-1/, processed/MS-2/, and processed/MS-3/: Processed training, validation, and test datasets, together with the corresponding trained model checkpoints.​
-• processed/MS-4-MS-6/: Scripts, datasets, and experimental results associated with MS-4 to MS-6. This directory includes the structure-wise data split, multi-mask datasets, and unified DDIN evaluation results.​
-The unified results include model checkpoints, training histories, training curves, and confusion matrices for five random seeds (17, 42, 123, 2025, and 3407).​
+• processed/MS-4-MS-6/: Scripts, datasets, and experimental results associated with MS-4 to MS-6. This directory includes the structure-wise data split, multi-mask datasets, and unified DDIN evaluation results.​​
 
 2.2 Baseline Models
 
@@ -27,7 +26,7 @@ The trained checkpoints are stored in the corresponding model directories.​
 The ablation study/ directory contains the MS-2 processed dataset and the Python script used for hyperparameter selection and ablation experiments.​
 The main script is:​
 • Hyperparameter_selection.py​
-The directory processed_dataset (MS-2)/ contains the processed graph data, experimental results, model checkpoints, confusion matrices, and learning curves associated with the ablation experiments.​
+The directory processed_dataset (MS-2)/ contains the processed graph data, experimental results, model checkpoints with the ablation experiments.​
 
 2.4 Ground-Motion Records
 
@@ -61,7 +60,7 @@ The main scripts are:​
 • DDIN_Sa.py: Implementation of the additional input feature experiments.​
 • MS-4-MS-6/DDIN_Sa_MS-4.py: Implementation of the corresponding experiments for the MS-4 to MS-6 data organization.​
 These experiments investigate whether combining PGA with Sa(T1) improves the damage-state inference performance of DDIN compared with using PGA alone.​
-The directory also contains processed datasets, trained model checkpoints, evaluation results, and confusion matrices for the corresponding experiments.​
+The directory also contains processed datasets, trained model checkpoints, and evaluation results for the corresponding experiments.​
 
 2.8 Structure-wise Data Split
 
