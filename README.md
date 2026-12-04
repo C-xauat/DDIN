@@ -98,77 +98,49 @@ A CUDA-enabled GPU is recommended for model training and inference. The software
 4.1 Table 6 and Fig. 8: Main Experimental Results
 
 The main DDIN experiments are implemented in:
-
 DDIN.py
-
 The processed datasets for the masking strategies are provided under:
-
 processed/
-
 To run the main implementation from the repository root:
-
 python DDIN.py
-
 The corresponding dataset and masking configuration should be selected according to the experiment being reproduced.
-
 The repository provides the trained model checkpoints for five random seeds:
-
 17, 42, 123, 2025, 3407
-
 For MS-4 to MS-6, the corresponding implementation and unified experimental results are organized under:
-
 processed/MS-4-MS-6/
 
 4.2 Table A.1: Performance Comparison
 
 Table A.1 compares the proposed DDIN with the baseline models.
-
 The implementations and processed datasets are available in:
-
 performance comparison/GCN/
 performance comparison/HGCN/
-
 The corresponding scripts are:
-
 GCN.py: Graph Convolutional Network.
-
 HGCN.py: Heterogeneous Graph Convolutional Network.
-
 To execute the GCN implementation:
-
 cd "performance comparison/GCN"
 python GCN.py
-
 To execute the HGCN implementation:
-
 cd "performance comparison/HGCN"
 python HGCN.py
-
 The corresponding training, validation, and test datasets, together with the trained model checkpoints, are provided in their respective directories.
 
 4.3 Table A.2: Hyperparameter Ablation Study
 
 The hyperparameter ablation experiments are implemented in:
-
 ablation study/Hyperparameter_selection.py
-
 The corresponding MS-2 dataset is provided in:
-
 ablation study/processed_dataset (MS-2)/
-
 To run the experiments:
-
 cd "ablation study"
 python Hyperparameter_selection.py
-
 The experimental outputs include the ablation result tables, model checkpoints, confusion matrices, epoch histories, and learning curves.
 
 4.4 Table A.3: Selected Ground-Motion Records
 
 The 21 selected unscaled ground-motion records are provided in:
-
 selected ground-motion records/
-
 The corresponding record files are organized into individual folders. Each folder contains the available ground-motion components and associated PEER NGA search-result information.
 These records provide the ground-motion data used in the study.
 
@@ -235,12 +207,5 @@ processed/MS-4-MS-6/
 The structure-wise split metadata, processed graph datasets, trained model checkpoints, and evaluation results are provided in the corresponding directories.
 Unlike the main experiments, which use sample-wise splitting, these supplementary experiments assign all samples belonging to the same structural prototype to a single subset. This evaluation examines the generalization capability of DDIN when applied to structural prototypes not represented in the training data.
 
-5. Data and Code Availability
-
-The source code, processed datasets, trained model checkpoints, selected ground-motion records, and structural response data are provided in this repository.
-Repository platform: JiHuLab (GitLab-based platform).
-Repository URL: https://jihulab.com/xxxxx12138/ddin
-
-6. Citation
-
+5. Citation
 If you use the code or data provided in this repository, please cite the associated publication:
